@@ -1,0 +1,59 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pineapple — Products</title>
+  <meta name="description" content="Explore Pineapple devices and accessories.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="Pineapple logo" class="logo"/>
+        <span class="text">Pineapple</span>
+      </a>
+      <nav class="nav">
+        <a href="products.html">Products</a>
+        <a href="story.html">Story</a>
+        <a href="index.html#buy" class="btn-ghost">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Devices & accessories</h1>
+        <p class="note">Minimal, durable, and designed for long‑term use.</p>
+        <div class="grid-3" style="margin-top:18px">
+          <div class="card"><img src="assets/img/device-card.svg" alt="Device card"><h3 style="margin-top:10px">Pine</h3><p class="note">Flagship device</p></div>
+          <div class="card"><img src="assets/img/device-card.svg" alt="Device card"><h3 style="margin-top:10px">Pine Mini</h3><p class="note">Compact form</p></div>
+          <div class="card"><img src="assets/img/device-card.svg" alt="Device card"><h3 style="margin-top:10px">Pine Pro</h3><p class="note">Power users</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container story-grid">
+        <div>
+          <h2>Materials that matter</h2>
+          <p class="note">We choose alloys and coatings that balance durability, feel, and longevity — then support devices with years of software updates.</p>
+          <a class="btn-ghost" href="story.html">Learn more</a>
+        </div>
+        <div><img src="assets/img/materials.svg" alt="Materials collage"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="y"></span> Pineapple</div>
+      <div class="note"><a href="index.html#buy">Pre‑order</a></div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
